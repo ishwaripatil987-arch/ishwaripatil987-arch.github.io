@@ -1,0 +1,1 @@
+function e(){let e=matchMedia(`(prefers-reduced-motion: reduce)`);document.querySelectorAll(`[data-autoplay]`).forEach(t=>{e.matches&&(t.controls=!0),new IntersectionObserver(([n])=>{n.isIntersecting&&!e.matches?t.play().catch(()=>{}):t.pause()}).observe(t)})}export{e as t};

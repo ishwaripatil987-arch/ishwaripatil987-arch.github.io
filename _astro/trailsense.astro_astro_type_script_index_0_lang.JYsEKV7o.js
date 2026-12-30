@@ -1,0 +1,1 @@
+import{t as e}from"./autoplay.Ds3dJdfG.js";e();
